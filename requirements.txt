@@ -1,0 +1,7 @@
+numpy
+numba
+scipy
+matplotlib
+moderngl
+glfw
+pillow
